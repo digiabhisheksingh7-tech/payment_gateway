@@ -1,0 +1,5 @@
+node_modules/
+.next/
+backend/data/
+backend/dist/
+.env.local
